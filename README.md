@@ -1,3 +1,15 @@
+> [!WARNING]
+> **This repo is deprecated.** It has been merged into [petro-nazarenko/claude-skills](https://github.com/petro-nazarenko/claude-skills) — a mega-bundle with 55+ checks across WCAG 2.2 *and* React Native.
+>
+> **New install command:**
+> ```
+> /plugin marketplace add petro-nazarenko/claude-skills
+> /plugin install wcag-auditor@claude-skills
+> ```
+> This repo remains functional but will not receive updates. Please migrate.
+
+---
+
 # wcag-auditor
 
 ![WCAG 2.2 AA](https://img.shields.io/badge/WCAG%202.2-AA%2FAAA-00d4aa?style=flat-square)
