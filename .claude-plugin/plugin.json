@@ -1,0 +1,14 @@
+{
+  "name": "wcag-auditor",
+  "version": "1.0.0",
+  "description": "WCAG 2.2 AA/AAA accessibility auditing, ARIA roles audit, color contrast detection, screen reader compatibility, and automated fix suggestions for frontend codebases.",
+  "author": {
+    "name": "Petro Nazarenko",
+    "email": "petrnzrnk@gmail.com",
+    "url": "https://github.com/petro-nazarenko"
+  },
+  "homepage": "https://petro-nazarenko.github.io/wcag-auditor",
+  "repository": "https://github.com/petro-nazarenko/wcag-auditor",
+  "license": "MIT",
+  "keywords": ["wcag", "accessibility", "a11y", "aria", "color-contrast", "screen-reader", "audit", "frontend"]
+}

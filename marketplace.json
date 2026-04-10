@@ -1,0 +1,16 @@
+{
+  "name": "wcag-auditor",
+  "description": "WCAG 2.2 accessibility auditor for Claude Code. Covers AA/AAA checks, ARIA audit, color contrast, screen reader compatibility, and automated fixes.",
+  "author": "petro-nazarenko",
+  "repository": "https://github.com/petro-nazarenko/wcag-auditor",
+  "homepage": "https://petro-nazarenko.github.io/wcag-auditor",
+  "license": "MIT",
+  "category": "frontend",
+  "keywords": ["wcag", "accessibility", "a11y", "aria", "audit"],
+  "plugins": [
+    {
+      "name": "wcag-auditor",
+      "source": "./"
+    }
+  ]
+}

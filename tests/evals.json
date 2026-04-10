@@ -1,0 +1,12 @@
+[
+  {"id":"tc-001","prompt":"Audit my React component for WCAG AA compliance. It has onClick on a div.","expected_triggers":["wcag-auditor"],"assertions":["mentions role=button","mentions keyboard","provides fix"]},
+  {"id":"tc-002","prompt":"Check color contrast ratio for #767676 on white background.","expected_triggers":["wcag-auditor"],"assertions":["mentions 4.5:1","calculates ratio","AA or fail verdict"]},
+  {"id":"tc-003","prompt":"Is my ARIA usage correct? I have role=button on a span without tabIndex.","expected_triggers":["wcag-auditor"],"assertions":["mentions tabIndex","mentions keyboard handler","fix provided"]},
+  {"id":"tc-004","prompt":"How do I make my modal dialog accessible for screen readers?","expected_triggers":["wcag-auditor"],"assertions":["mentions focus trap","mentions aria-modal","mentions Escape key"]},
+  {"id":"tc-005","prompt":"WCAG 2.2 new criteria — what changed and how do I implement them?","expected_triggers":["wcag-auditor"],"assertions":["mentions 2.5.8","mentions Focus Appearance","code example"]},
+  {"id":"tc-006","prompt":"Audit my navigation for keyboard accessibility issues.","expected_triggers":["wcag-auditor"],"assertions":["mentions skip link","mentions focus visible","mentions tab order"]},
+  {"id":"tc-007","prompt":"My icon buttons have no text. How to fix for screen readers?","expected_triggers":["wcag-auditor"],"assertions":["mentions aria-label","code example","before after"]},
+  {"id":"tc-008","prompt":"Government website needs WCAG AA certification. Where do I start?","expected_triggers":["wcag-auditor"],"assertions":["mentions audit checklist","mentions severity","structured plan"]},
+  {"id":"tc-009","prompt":"Check my form for accessibility — inputs have placeholder but no label.","expected_triggers":["wcag-auditor"],"assertions":["mentions htmlFor","mentions 3.3.2","fix provided"]},
+  {"id":"tc-010","prompt":"Generate a full accessibility audit report for my e-commerce checkout flow.","expected_triggers":["wcag-auditor"],"assertions":["structured report","severity levels","WCAG criteria cited"]}
+]
